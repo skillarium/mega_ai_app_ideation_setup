@@ -1,0 +1,17 @@
+{
+  "num": 58,
+  "title": "The Mega AI App Ideation & Setup",
+  "concept": "Problem solving architecture",
+  "summary": "Customizable template to design a mega AI app for a school/village problem.",
+  "kind": "capstone_setup",
+  "labels": [
+    "plan"
+  ],
+  "demo_map": {
+    "plan": "project plan"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
